@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fightpreset",
+  "version": "${version}",
+  "name": "FightPreset",
+  "description": "Save inventory layouts and compare your current inventory with ghost-slot guidance.",
+  "authors": ["FightPreset Contributors"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.fightpreset.FightPresetClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
